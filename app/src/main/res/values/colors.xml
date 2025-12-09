@@ -1,0 +1,15 @@
+<resources>
+    <!-- Pink & Grey Theme -->
+    <color name="pink_primary">#D63384</color>
+    <color name="pink_primary_dark">#A31F5B</color>
+    <color name="pink_accent">#F06292</color>
+    <color name="grey_background">#F5F5F5</color>
+    <color name="grey_text">#555555</color>
+    <color name="white">#FFFFFF</color>
+    <color name="pink_grey">#D63384</color> <!-- contoh pink -->
+    <color name="pink_grey_dark">#A52A6B</color>
+    <color name="grey_accent">#E0E0E0</color>
+    <color name="pink_light">#F8BBD0</color> <!-- contoh pink cair -->
+    <color name="pink_dark">#A52A6B</color> <!-- contoh pink gelap -->
+
+</resources>

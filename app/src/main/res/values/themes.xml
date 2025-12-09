@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Theme.VehicleLoanCalculator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pink_accent</item>
+        <item name="colorPrimaryVariant">@color/pink_accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/grey_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Menu popup / overflow color -->
+        <item name="popupTheme">@style/Theme.PopupOverlay</item>
+
+        <item name="android:windowBackground">@color/grey_background</item>
+        <item name="android:textColor">@color/grey_text</item>
+    </style>
+
+    <style name="Theme.PopupOverlay" parent="ThemeOverlay.MaterialComponents.Light">
+        <item name="colorPrimary">@color/pink_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+</resources>
